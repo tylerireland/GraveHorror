@@ -1,0 +1,76 @@
+[gd_scene load_steps=9 format=3 uid="uid://y7aoj6qt1kv4"]
+
+[ext_resource type="Script" uid="uid://dwm8dy5abu4is" path="res://scripts/dead_zombie.gd" id="1_lokmx"]
+[ext_resource type="Texture2D" uid="uid://b6hvqr534h50v" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Dead Corpses With Flies Animation Frames/Zombie-Tileset---_0290_Capa-291.png" id="8_t3qus"]
+[ext_resource type="Texture2D" uid="uid://duok2vqksqf5k" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Dead Corpses With Flies Animation Frames/Zombie-Tileset---_0293_Capa-294.png" id="9_jaumn"]
+[ext_resource type="Texture2D" uid="uid://dxsf1t2jlpwxr" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Dead Corpses With Flies Animation Frames/Zombie-Tileset---_0295_Capa-296.png" id="10_mddi6"]
+[ext_resource type="Texture2D" uid="uid://bfqmfsscdtvug" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Dead Corpses With Flies Animation Frames/Zombie-Tileset---_0291_Capa-292.png" id="11_mfbde"]
+[ext_resource type="Texture2D" uid="uid://cii8yom5cj8ef" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Dead Corpses With Flies Animation Frames/Zombie-Tileset---_0292_Capa-293.png" id="12_x2ukl"]
+[ext_resource type="Texture2D" uid="uid://bjqvpbdqvpo14" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Dead Corpses With Flies Animation Frames/Zombie-Tileset---_0294_Capa-295.png" id="13_l5yxj"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3co6u"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_t3qus")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_jaumn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_mddi6")
+}],
+"loop": true,
+"name": &"laying",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_mfbde")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_x2ukl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_l5yxj")
+}],
+"loop": true,
+"name": &"leaning",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_t3qus")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_jaumn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_mddi6")
+}],
+"loop": true,
+"name": &"z_laying",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_mfbde")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_x2ukl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_l5yxj")
+}],
+"loop": true,
+"name": &"z_leaning",
+"speed": 5.0
+}]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D"]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_3co6u")
+animation = &"z_leaning"
+frame_progress = 0.0395522
+script = ExtResource("1_lokmx")
+animation_type = "laying"

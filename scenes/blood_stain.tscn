@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://cil4cjtkwfm6y"]
+
+[ext_resource type="Texture2D" uid="uid://bunu15y4x4q1r" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Random Blood Stains/Zombie-Tileset---_0384_Capa-385.png" id="1_v6ggc"]
+[ext_resource type="Script" uid="uid://b4wmk6b3ef2xb" path="res://scripts/blood_stain.gd" id="2_lcbeq"]
+
+[node name="BloodStain" type="Sprite2D"]
+texture_filter = 1
+texture = ExtResource("1_v6ggc")
+script = ExtResource("2_lcbeq")

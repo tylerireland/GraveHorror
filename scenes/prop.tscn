@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://kd1kacu05bjr"]
+
+[ext_resource type="Script" uid="uid://bmukv2pyiaonf" path="res://scripts/prop.gd" id="2_k61xc"]
+
+[node name="Prop" type="StaticBody2D"]
+texture_filter = 1
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("2_k61xc")

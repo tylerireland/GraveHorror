@@ -1,0 +1,42 @@
+[gd_scene load_steps=8 format=3 uid="uid://0l0v0s07orpr"]
+
+[ext_resource type="Texture2D" uid="uid://rpcswadcbeg8" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Blood Animation Frames/Zombie-Tileset---_0379_Capa-380.png" id="1_8qiea"]
+[ext_resource type="Texture2D" uid="uid://daldu1jbrcdk4" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Blood Animation Frames/Zombie-Tileset---_0380_Capa-381.png" id="2_4atxx"]
+[ext_resource type="Texture2D" uid="uid://n5141v64vtae" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Blood Animation Frames/Zombie-Tileset---_0381_Capa-382.png" id="3_31cwg"]
+[ext_resource type="Texture2D" uid="uid://3armkmvjnlb6" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Blood Animation Frames/Zombie-Tileset---_0382_Capa-383.png" id="4_ag340"]
+[ext_resource type="Texture2D" uid="uid://cy7unq4didhml" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Blood Animation Frames/Zombie-Tileset---_0383_Capa-384.png" id="5_g1rar"]
+[ext_resource type="Script" uid="uid://b4uyhbkp7k3fx" path="res://scripts/blood.gd" id="6_k0bd8"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rkvhr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_8qiea")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_4atxx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_31cwg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ag340")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_g1rar")
+}],
+"loop": false,
+"name": &"default",
+"speed": 20.0
+}]
+
+[node name="Blood" type="AnimatedSprite2D"]
+texture_filter = 1
+scale = Vector2(0.75, 0.75)
+sprite_frames = SubResource("SpriteFrames_rkvhr")
+autoplay = "default"
+frame = 4
+frame_progress = 1.0
+script = ExtResource("6_k0bd8")
+
+[connection signal="animation_finished" from="." to="." method="_on_animation_finished"]

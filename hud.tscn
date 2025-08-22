@@ -1,0 +1,176 @@
+[gd_scene load_steps=10 format=3 uid="uid://beglk0q0oq4ma"]
+
+[ext_resource type="Texture2D" path="res://HealthBar/back.png" id="1_8sq4i"]
+[ext_resource type="Script" uid="uid://cjaxb5h2mg3n4" path="res://hud.gd" id="1_a2258"]
+[ext_resource type="Texture2D" path="res://HealthBar/stamina.png" id="2_8sq4i"]
+[ext_resource type="Texture2D" path="res://HealthBar/health.png" id="2_640wx"]
+[ext_resource type="Texture2D" uid="uid://cjvrmkh81dtfl" path="res://Used Assets/Pickable Items and Weapons/Zombie-Tileset---_0334_Capa-335.png" id="4_rftc2"]
+[ext_resource type="Texture2D" uid="uid://yewbbpy67bri" path="res://Used Assets/Pickable Items and Weapons/Zombie-Tileset---_0338_Capa-339.png" id="5_61f8s"]
+[ext_resource type="Texture2D" uid="uid://dbqjvq5e8nqya" path="res://hud/slot.png" id="5_a2258"]
+[ext_resource type="Texture2D" uid="uid://cl31ovfofsr24" path="res://Used Assets/Pickable Items and Weapons/Zombie-Tileset---_0329_Capa-330.png" id="6_g10ll"]
+[ext_resource type="Texture2D" uid="uid://d32fs2tfs8cvj" path="res://Used Assets/Pickable Items and Weapons/Zombie-Tileset---_0340_Capa-341.png" id="7_gpiub"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_a2258")
+
+[node name="Hotbar" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 363.0
+offset_top = 516.0
+offset_right = 543.0
+offset_bottom = 556.0
+scale = Vector2(2.088, 2.088)
+
+[node name="FirearmSlot" type="Button" parent="Hotbar"]
+texture_filter = 1
+custom_minimum_size = Vector2(42, 0)
+layout_mode = 2
+action_mode = 0
+icon = ExtResource("5_a2258")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="CenterContainer" type="CenterContainer" parent="Hotbar/FirearmSlot"]
+offset_left = 3.83142
+offset_top = 2.87353
+offset_right = 43.8314
+offset_bottom = 42.8735
+scale = Vector2(0.85995, 0.85995)
+
+[node name="TextureRect" type="TextureRect" parent="Hotbar/FirearmSlot/CenterContainer"]
+custom_minimum_size = Vector2(23.51, 21.325)
+layout_mode = 2
+texture = ExtResource("4_rftc2")
+stretch_mode = 5
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Hotbar/FirearmSlot"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 28.2567
+offset_top = 21.0728
+offset_right = 68.2567
+offset_bottom = 61.0728
+scale = Vector2(0.458164, 0.458164)
+text = "1"
+
+[node name="MeleeSlot" type="Button" parent="Hotbar"]
+texture_filter = 1
+custom_minimum_size = Vector2(42, 0)
+layout_mode = 2
+action_mode = 0
+icon = ExtResource("5_a2258")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="CenterContainer" type="CenterContainer" parent="Hotbar/MeleeSlot"]
+offset_left = 0.911874
+offset_top = -2.92314e-05
+offset_right = 40.9119
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="Hotbar/MeleeSlot/CenterContainer"]
+custom_minimum_size = Vector2(23.51, 21.325)
+layout_mode = 2
+texture = ExtResource("5_61f8s")
+stretch_mode = 5
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="Hotbar/MeleeSlot"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 27.7548
+offset_top = 21.5517
+offset_right = 67.7548
+offset_bottom = 61.5517
+scale = Vector2(0.458164, 0.458164)
+text = "2"
+
+[node name="ExplosivesSlot" type="Button" parent="Hotbar"]
+texture_filter = 1
+custom_minimum_size = Vector2(42, 0)
+layout_mode = 2
+action_mode = 0
+icon = ExtResource("5_a2258")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="CenterContainer" type="CenterContainer" parent="Hotbar/ExplosivesSlot"]
+offset_left = 0.911874
+offset_top = -2.92314e-05
+offset_right = 40.9119
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="Hotbar/ExplosivesSlot/CenterContainer"]
+custom_minimum_size = Vector2(23.51, 21.325)
+layout_mode = 2
+texture = ExtResource("6_g10ll")
+stretch_mode = 5
+
+[node name="RichTextLabel3" type="RichTextLabel" parent="Hotbar/ExplosivesSlot"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 27.7318
+offset_top = 22.5095
+offset_right = 67.7318
+offset_bottom = 62.5095
+scale = Vector2(0.458164, 0.458164)
+text = "3"
+
+[node name="HealthSlot" type="Button" parent="Hotbar"]
+texture_filter = 1
+custom_minimum_size = Vector2(42, 0)
+layout_mode = 2
+action_mode = 0
+icon = ExtResource("5_a2258")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="CenterContainer" type="CenterContainer" parent="Hotbar/HealthSlot"]
+offset_left = 0.911874
+offset_top = -2.92314e-05
+offset_right = 40.9119
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="Hotbar/HealthSlot/CenterContainer"]
+custom_minimum_size = Vector2(23.51, 21.325)
+layout_mode = 2
+texture = ExtResource("7_gpiub")
+stretch_mode = 5
+
+[node name="RichTextLabel4" type="RichTextLabel" parent="Hotbar/HealthSlot"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 28.1877
+offset_top = 22.5095
+offset_right = 68.1877
+offset_bottom = 62.5095
+scale = Vector2(0.458164, 0.458164)
+text = "4"
+
+[node name="HealthBar" type="TextureProgressBar" parent="."]
+texture_filter = 1
+offset_right = 96.0
+offset_bottom = 16.0
+scale = Vector2(7.9384, 6.99358)
+texture_under = ExtResource("1_8sq4i")
+texture_progress = ExtResource("2_640wx")
+texture_progress_offset = Vector2(0.985, 1.01)
+
+[node name="StaminaBar" type="TextureProgressBar" parent="."]
+texture_filter = 1
+offset_left = 2.0
+offset_top = 32.0
+offset_right = 98.0
+offset_bottom = 48.0
+scale = Vector2(7.9384, 6.99358)
+value = 100.0
+texture_under = ExtResource("1_8sq4i")
+texture_progress = ExtResource("2_8sq4i")
+texture_progress_offset = Vector2(0.985, 1.01)

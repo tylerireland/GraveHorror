@@ -1,0 +1,41 @@
+[gd_scene load_steps=7 format=3 uid="uid://dpcee5t1b2xgm"]
+
+[ext_resource type="Texture2D" uid="uid://bksvjxd6d10vm" path="res://Used Assets/Knife Attack Animation Frames/Zombie-Tileset---_0375_Capa-376.png" id="1_d7o3w"]
+[ext_resource type="Texture2D" uid="uid://dn36dkbnd34qc" path="res://Used Assets/Knife Attack Animation Frames/Zombie-Tileset---_0376_Capa-377.png" id="2_3t30c"]
+[ext_resource type="Texture2D" uid="uid://dfoffgs7er73p" path="res://Used Assets/Knife Attack Animation Frames/Zombie-Tileset---_0377_Capa-378.png" id="3_mp0qb"]
+[ext_resource type="Texture2D" uid="uid://bdyegvmx4fye8" path="res://Used Assets/Knife Attack Animation Frames/Zombie-Tileset---_0378_Capa-379.png" id="4_a4e6w"]
+[ext_resource type="Script" uid="uid://c6lr3qjqxeefc" path="res://pvz/swing_animation.gd" id="5_3t30c"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_k7ypm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_d7o3w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_3t30c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_mp0qb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_a4e6w")
+}],
+"loop": false,
+"name": &"swing",
+"speed": 8.0
+}]
+
+[node name="SwingAnimation" type="AnimatedSprite2D"]
+texture_filter = 1
+position = Vector2(-6, 0)
+rotation = -4.71239
+scale = Vector2(-1, 1)
+sprite_frames = SubResource("SpriteFrames_k7ypm")
+animation = &"swing"
+autoplay = "swing"
+frame = 3
+frame_progress = 1.0
+script = ExtResource("5_3t30c")
+
+[connection signal="animation_finished" from="." to="." method="_on_animation_finished"]

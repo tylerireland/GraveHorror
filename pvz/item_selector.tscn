@@ -1,0 +1,29 @@
+[gd_scene load_steps=3 format=3 uid="uid://bgebo873kkguh"]
+
+[ext_resource type="Script" uid="uid://c7tnntmwtagaj" path="res://pvz/item_selector.gd" id="1_0g5t5"]
+[ext_resource type="Theme" uid="uid://dlniagdd42ga4" path="res://pvz/button_theme.tres" id="1_itppm"]
+
+[node name="ItemSelector" type="Button"]
+texture_filter = 1
+offset_left = 344.0
+offset_top = 24.0
+offset_right = 408.0
+offset_bottom = 88.0
+theme = ExtResource("1_itppm")
+script = ExtResource("1_0g5t5")
+cost = 10
+
+[node name="Price" type="RichTextLabel" parent="."]
+z_index = 1000
+layout_mode = 0
+offset_top = 32.0
+offset_right = 64.0
+offset_bottom = 64.0
+mouse_filter = 2
+text = "10"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

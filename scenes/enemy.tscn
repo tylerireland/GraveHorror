@@ -1,0 +1,165 @@
+[gd_scene load_steps=19 format=3 uid="uid://d2tjt6vrtqoxo"]
+
+[ext_resource type="Script" uid="uid://br5mwe6y6jw14" path="res://scripts/enemy.gd" id="1_ar8e5"]
+[ext_resource type="Texture2D" uid="uid://bmr6yfvcne0sk" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Skinny Walking Zombie Animation/Zombie-Tileset---_0394_Capa-395.png" id="2_ar8e5"]
+[ext_resource type="PackedScene" uid="uid://bpcq1l1u62548" path="res://scenes/melee.tscn" id="2_j0cyh"]
+[ext_resource type="Texture2D" uid="uid://e8cech1abfyx" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Skinny Walking Zombie Animation/Zombie-Tileset---_0398_Capa-399.png" id="3_doop2"]
+[ext_resource type="Texture2D" uid="uid://dimv0fcxv65r6" path="res://Used Assets/Skinny Walking Zombie Animation/Zombie-Tileset---_0398_Capa-399 - Copy.png" id="4_5hcft"]
+[ext_resource type="Texture2D" uid="uid://bb6plqhqpdram" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Skinny Walking Zombie Animation/Zombie-Tileset---_0400_Capa-401.png" id="5_nnovl"]
+[ext_resource type="Texture2D" uid="uid://xieocdbiymy8" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Skinny Walking Zombie Animation/Zombie-Tileset---_0396_Capa-397.png" id="6_jmwgi"]
+[ext_resource type="Texture2D" uid="uid://q4g1pcjvbtns" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Skinny Walking Zombie Animation/Zombie-Tileset---_0395_Capa-396.png" id="7_g2u8i"]
+[ext_resource type="Texture2D" uid="uid://diql21c0tq5xd" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Skinny Walking Zombie Animation/Zombie-Tileset---_0397_Capa-398.png" id="8_otto8"]
+[ext_resource type="Texture2D" uid="uid://60ituclep82a" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Skinny Walking Zombie Animation/Zombie-Tileset---_0399_Capa-400.png" id="9_8q82m"]
+[ext_resource type="Texture2D" uid="uid://b5wlagulbkhbi" path="res://Used Assets/Skinny Walking Zombie Animation/Zombie-Tileset---_0397_Capa-398 - Copy.png" id="10_epc7x"]
+[ext_resource type="Texture2D" uid="uid://p77wbaqwwovw" path="res://Used Assets/Skinny Walking Zombie Animation/Zombie-Tileset---_0399_Capa-400 - Copy.png" id="11_o7rgc"]
+[ext_resource type="Texture2D" uid="uid://cpf8w13kr72t6" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Skinny Walking Zombie Animation/Zombie-Tileset---_0401_Capa-402.png" id="12_kdav3"]
+[ext_resource type="Texture2D" uid="uid://16dddqemnbvo" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Skinny Walking Zombie Animation/Zombie-Tileset---_0402_Capa-403.png" id="13_jpbtr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g0wcc"]
+size = Vector2(8, 10)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_q13i1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ar8e5")
+}],
+"loop": true,
+"name": &"idle_down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_doop2")
+}],
+"loop": true,
+"name": &"idle_left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_5hcft")
+}],
+"loop": true,
+"name": &"idle_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_nnovl")
+}],
+"loop": true,
+"name": &"idle_up",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_jmwgi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_g2u8i")
+}],
+"loop": true,
+"name": &"walk_down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_otto8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_8q82m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_otto8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_doop2")
+}],
+"loop": true,
+"name": &"walk_left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_epc7x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_o7rgc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_epc7x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_5hcft")
+}],
+"loop": true,
+"name": &"walk_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_kdav3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_jpbtr")
+}],
+"loop": true,
+"name": &"walk_up",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ar8e5"]
+radius = 98.732
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g0wcc"]
+radius = 6.0
+height = 14.0
+
+[node name="Enemy" type="CharacterBody2D" node_paths=PackedStringArray("animated_sprite") groups=["Enemies"]]
+y_sort_enabled = true
+collision_layer = 2
+collision_mask = 4
+script = ExtResource("1_ar8e5")
+animated_sprite = NodePath("AnimatedSprite2D")
+speed = 1.0
+strength = 1.0
+max_health = 5.0
+
+[node name="Melee" parent="." instance=ExtResource("2_j0cyh")]
+damage = 1.0
+
+[node name="ColliderComponent" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_g0wcc")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_q13i1")
+animation = &"idle_down"
+
+[node name="TargetArea" type="Area2D" parent="."]
+unique_name_in_owner = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TargetArea"]
+shape = SubResource("CircleShape2D_ar8e5")
+
+[node name="AttackArea" type="Area2D" parent="."]
+position = Vector2(0, -5)
+scale = Vector2(1.33523, 1.37656)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackArea"]
+position = Vector2(0, 3)
+shape = SubResource("CapsuleShape2D_g0wcc")
+
+[node name="Timer" type="Timer" parent="."]
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="."]
+
+[node name="RandomPositionTimer" type="Timer" parent="."]
+
+[connection signal="body_entered" from="TargetArea" to="." method="_on_target_area_body_entered"]
+[connection signal="body_exited" from="TargetArea" to="." method="_on_target_area_body_exited"]
+[connection signal="body_entered" from="AttackArea" to="." method="_on_attack_area_body_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_attack_delay_timeout"]
+[connection signal="target_reached" from="NavigationAgent2D" to="." method="_on_navigation_agent_2d_target_reached"]
+[connection signal="timeout" from="RandomPositionTimer" to="." method="_on_random_position_timer_timeout"]

@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://o2h2bvnrpcw0"]
+
+[ext_resource type="Script" uid="uid://pisdinn211kb" path="res://scripts/loot_crate.gd" id="1_sjv3o"]
+[ext_resource type="Texture2D" uid="uid://dg16ir863n4et" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Spawning Item Box Animation Frames + Broken Box Pieces/Zombie-Tileset---_0288_Capa-289.png" id="2_p07ow"]
+
+[node name="LootCrate" type="RigidBody2D"]
+script = ExtResource("1_sjv3o")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+texture = ExtResource("2_p07ow")

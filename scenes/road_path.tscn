@@ -1,0 +1,162 @@
+[gd_scene load_steps=48 format=3 uid="uid://d0gv8u1jymutb"]
+
+[ext_resource type="Texture2D" uid="uid://bkas2iuvygx3p" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0053_Capa-54.png" id="1_l7kg0"]
+[ext_resource type="Texture2D" uid="uid://bj4a8hx1qlku" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0029_Capa-30.png" id="2_iexj7"]
+[ext_resource type="Texture2D" uid="uid://b8pym7cqaxhrd" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0042_Capa-43.png" id="3_vkktu"]
+[ext_resource type="Texture2D" uid="uid://drx8x11sd7pbf" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0043_Capa-44.png" id="4_twuxb"]
+[ext_resource type="Texture2D" uid="uid://c6uol6o4kf7y0" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0044_Capa-45.png" id="5_clto3"]
+[ext_resource type="Texture2D" uid="uid://c2tlk18qbu2u5" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0045_Capa-46.png" id="6_3an5y"]
+[ext_resource type="Texture2D" uid="uid://cxlk0dxpt7s48" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0046_Capa-47.png" id="7_hu5jn"]
+[ext_resource type="Texture2D" uid="uid://d2upifgcvw481" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0030_Capa-31.png" id="8_e8m62"]
+[ext_resource type="Texture2D" uid="uid://b8hvfvr7dsd15" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0031_Capa-32.png" id="9_o4tiq"]
+[ext_resource type="Texture2D" uid="uid://diqv71emj7app" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0032_Capa-33.png" id="10_eygrs"]
+[ext_resource type="Texture2D" uid="uid://tennfayfxew2" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0033_Capa-34.png" id="11_id7td"]
+[ext_resource type="Texture2D" uid="uid://be3tvl2dq3yf4" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0034_Capa-35.png" id="12_v0d3g"]
+[ext_resource type="Texture2D" uid="uid://natc8sj07r77" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0039_Capa-40.png" id="13_ein8b"]
+[ext_resource type="Texture2D" uid="uid://cv0kd6ao2bmf2" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0040_Capa-41.png" id="14_lahrd"]
+[ext_resource type="Texture2D" uid="uid://u8nrx2k8q7ph" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0041_Capa-42.png" id="15_78tr4"]
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_aneaw"]
+tile_data = PackedInt32Array(0, 1, 0, 65536, 1, 0, 131072, 1, 0, 1, 0, 0, 65537, 0, 0, 131073, 0, 0, 2, 8, 0, 65538, 0, 0, 131074, 9, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_r34s4"]
+tile_data = PackedInt32Array(0, 11, 0, 65536, 0, 0, 131072, 10, 0, 1, 0, 0, 65537, 0, 0, 131073, 0, 0, 2, 7, 0, 65538, 7, 0, 131074, 7, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_fmptn"]
+tile_data = PackedInt32Array(0, 12, 0, 65536, 0, 0, 131072, 14, 0, 1, 12, 0, 65537, 0, 0, 131073, 14, 0, 2, 12, 0, 65538, 0, 0, 131074, 14, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_q0x10"]
+tile_data = PackedInt32Array(0, 0, 0, 65536, 0, 0, 131072, 0, 0, 1, 0, 0, 65537, 0, 0, 131073, 0, 0, 2, 0, 0, 65538, 0, 0, 131074, 0, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_l7kg0"]
+tile_data = PackedInt32Array(0, 3, 0, 65536, 1, 0, 131072, 2, 0, 1, 12, 0, 65537, 0, 0, 131073, 14, 0, 2, 12, 0, 65538, 0, 0, 131074, 14, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_iexj7"]
+tile_data = PackedInt32Array(0, 12, 0, 65536, 0, 0, 131072, 14, 0, 1, 12, 0, 65537, 0, 0, 131073, 14, 0, 2, 4, 0, 65538, 7, 0, 131074, 5, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_vkktu"]
+tile_data = PackedInt32Array(0, 1, 0, 65536, 1, 0, 131072, 2, 0, 1, 0, 0, 65537, 0, 0, 131073, 14, 0, 2, 7, 0, 65538, 7, 0, 131074, 5, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_twuxb"]
+tile_data = PackedInt32Array(0, 3, 0, 65536, 1, 0, 131072, 1, 0, 1, 12, 0, 65537, 0, 0, 131073, 0, 0, 2, 4, 0, 65538, 7, 0, 131074, 7, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_uod4y"]
+tile_data = PackedInt32Array(0, 3, 0, 65536, 1, 0, 131072, 1, 0, 1, 12, 0, 65537, 0, 0, 131073, 0, 0, 2, 12, 0, 65538, 0, 0, 131074, 9, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_or1oa"]
+tile_data = PackedInt32Array(0, 12, 0, 65536, 0, 0, 131072, 10, 0, 1, 12, 0, 65537, 0, 0, 131073, 0, 0, 2, 4, 0, 65538, 7, 0, 131074, 7, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_b24h6"]
+tile_data = PackedInt32Array(0, 1, 0, 65536, 1, 0, 131072, 2, 0, 1, 0, 0, 65537, 0, 0, 131073, 14, 0, 2, 8, 0, 65538, 0, 0, 131074, 14, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_2l78k"]
+tile_data = PackedInt32Array(0, 11, 0, 65536, 0, 0, 131072, 14, 0, 1, 0, 0, 65537, 0, 0, 131073, 14, 0, 2, 7, 0, 65538, 7, 0, 131074, 5, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_k53k3"]
+tile_data = PackedInt32Array(0, 11, 0, 65536, 0, 0, 131072, 10, 0, 1, 0, 0, 65537, 0, 0, 131073, 0, 0, 2, 8, 0, 65538, 0, 0, 131074, 9, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_p7ir2"]
+tile_data = PackedInt32Array(0, 11, 0, 65536, 0, 0, 131072, 14, 0, 1, 0, 0, 65537, 0, 0, 131073, 14, 0, 2, 8, 0, 65538, 0, 0, 131074, 14, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_jki7c"]
+tile_data = PackedInt32Array(0, 12, 0, 65536, 0, 0, 131072, 10, 0, 1, 12, 0, 65537, 0, 0, 131073, 0, 0, 2, 12, 0, 65538, 0, 0, 131074, 9, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_jusvg"]
+tile_data = PackedInt32Array(0, 1, 0, 65536, 1, 0, 131072, 1, 0, 1, 0, 0, 65537, 0, 0, 131073, 0, 0, 2, 7, 0, 65538, 7, 0, 131074, 7, 0)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3rhtc"]
+texture = ExtResource("1_l7kg0")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_n1x8y"]
+texture = ExtResource("2_iexj7")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mv3gb"]
+texture = ExtResource("3_vkktu")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vxwp0"]
+texture = ExtResource("4_twuxb")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_20edf"]
+texture = ExtResource("5_clto3")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xcnw2"]
+texture = ExtResource("6_3an5y")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_p3uvr"]
+texture = ExtResource("7_hu5jn")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_h1xo6"]
+texture = ExtResource("8_e8m62")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vx7fa"]
+texture = ExtResource("9_o4tiq")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_c8wec"]
+texture = ExtResource("10_eygrs")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fmigh"]
+texture = ExtResource("11_id7td")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pa2te"]
+texture = ExtResource("12_v0d3g")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hg1ms"]
+texture = ExtResource("13_ein8b")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8fnhg"]
+texture = ExtResource("14_lahrd")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vllv4"]
+texture = ExtResource("15_78tr4")
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_48yxm"]
+sources/0 = SubResource("TileSetAtlasSource_3rhtc")
+sources/1 = SubResource("TileSetAtlasSource_n1x8y")
+sources/2 = SubResource("TileSetAtlasSource_h1xo6")
+sources/3 = SubResource("TileSetAtlasSource_vx7fa")
+sources/4 = SubResource("TileSetAtlasSource_c8wec")
+sources/5 = SubResource("TileSetAtlasSource_fmigh")
+sources/6 = SubResource("TileSetAtlasSource_pa2te")
+sources/7 = SubResource("TileSetAtlasSource_hg1ms")
+sources/8 = SubResource("TileSetAtlasSource_8fnhg")
+sources/9 = SubResource("TileSetAtlasSource_vllv4")
+sources/10 = SubResource("TileSetAtlasSource_mv3gb")
+sources/11 = SubResource("TileSetAtlasSource_vxwp0")
+sources/12 = SubResource("TileSetAtlasSource_20edf")
+sources/13 = SubResource("TileSetAtlasSource_xcnw2")
+sources/14 = SubResource("TileSetAtlasSource_p3uvr")
+pattern_0 = SubResource("TileMapPattern_aneaw")
+pattern_1 = SubResource("TileMapPattern_r34s4")
+pattern_2 = SubResource("TileMapPattern_uod4y")
+pattern_3 = SubResource("TileMapPattern_or1oa")
+pattern_4 = SubResource("TileMapPattern_b24h6")
+pattern_5 = SubResource("TileMapPattern_2l78k")
+pattern_6 = SubResource("TileMapPattern_k53k3")
+pattern_7 = SubResource("TileMapPattern_p7ir2")
+pattern_8 = SubResource("TileMapPattern_jki7c")
+pattern_9 = SubResource("TileMapPattern_jusvg")
+pattern_10 = SubResource("TileMapPattern_fmptn")
+pattern_11 = SubResource("TileMapPattern_q0x10")
+pattern_12 = SubResource("TileMapPattern_l7kg0")
+pattern_13 = SubResource("TileMapPattern_iexj7")
+pattern_14 = SubResource("TileMapPattern_vkktu")
+pattern_15 = SubResource("TileMapPattern_twuxb")
+
+[node name="Roads" type="TileMapLayer"]
+texture_filter = 1
+tile_set = SubResource("TileSet_48yxm")

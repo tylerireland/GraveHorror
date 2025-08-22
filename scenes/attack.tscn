@@ -1,0 +1,58 @@
+[gd_scene load_steps=8 format=3 uid="uid://dgpqfh73mt86m"]
+
+[ext_resource type="Script" uid="uid://c603w0p5qnrm6" path="res://scripts/attack_component.gd" id="1_fx45w"]
+[ext_resource type="Texture2D" uid="uid://bksvjxd6d10vm" path="res://Used Assets/Knife Attack Animation Frames/Zombie-Tileset---_0375_Capa-376.png" id="1_nfqjh"]
+[ext_resource type="Texture2D" uid="uid://dn36dkbnd34qc" path="res://Used Assets/Knife Attack Animation Frames/Zombie-Tileset---_0376_Capa-377.png" id="2_fx45w"]
+[ext_resource type="Texture2D" uid="uid://dfoffgs7er73p" path="res://Used Assets/Knife Attack Animation Frames/Zombie-Tileset---_0377_Capa-378.png" id="3_y2sw2"]
+[ext_resource type="Texture2D" uid="uid://bdyegvmx4fye8" path="res://Used Assets/Knife Attack Animation Frames/Zombie-Tileset---_0378_Capa-379.png" id="4_v7mu4"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8t30j"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_nfqjh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_fx45w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_y2sw2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_v7mu4")
+}],
+"loop": false,
+"name": &"swing",
+"speed": 8.0
+}]
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_fx45w"]
+b = Vector2(15, 0)
+
+[node name="Attack" type="Node2D"]
+rotation = -4.71238
+script = ExtResource("1_fx45w")
+
+[node name="SwingAnimation" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+position = Vector2(12.5001, -1.00011)
+rotation = -1.57079
+sprite_frames = SubResource("SpriteFrames_8t30j")
+animation = &"swing"
+autoplay = "swing"
+frame = 3
+frame_progress = 1.0
+
+[node name="DangerArea" type="Area2D" parent="."]
+position = Vector2(12.5001, -1.00011)
+rotation = -1.57079
+collision_layer = 8
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DangerArea"]
+position = Vector2(-9.00007, -4.49997)
+scale = Vector2(1.24, 5.36)
+shape = SubResource("SegmentShape2D_fx45w")
+
+[connection signal="animation_finished" from="SwingAnimation" to="." method="_on_swing_animation_animation_finished"]
+[connection signal="body_entered" from="DangerArea" to="." method="_on_danger_area_body_entered"]

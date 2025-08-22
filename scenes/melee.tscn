@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://bpcq1l1u62548"]
+
+[ext_resource type="Script" uid="uid://dmerl2bhvvo2h" path="res://scripts/melee.gd" id="1_v46oj"]
+
+[node name="Melee" type="Node2D"]
+texture_filter = 1
+script = ExtResource("1_v46oj")

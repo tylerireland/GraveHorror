@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://dmmkc3m7cqlro"]
+
+[ext_resource type="Script" uid="uid://dqc6evgbv0h3y" path="res://scripts/firearm.gd" id="1_fsr57"]
+
+[node name="Firearm" type="Node2D"]
+texture_filter = 1
+script = ExtResource("1_fsr57")
+firepower = 100.0
+damage = 2.0

@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://dkjh5a0lxk1q1"]
+
+[ext_resource type="Theme" uid="uid://dlniagdd42ga4" path="res://pvz/button_theme.tres" id="1_00b8m"]
+[ext_resource type="Script" uid="uid://di4xuh774r2o1" path="res://pvz/grid_tile.gd" id="1_63oc1"]
+
+[node name="GridTile" type="Button"]
+offset_right = 16.0
+offset_bottom = 16.0
+theme = ExtResource("1_00b8m")
+script = ExtResource("1_63oc1")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

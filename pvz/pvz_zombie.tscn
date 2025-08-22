@@ -1,0 +1,145 @@
+[gd_scene load_steps=17 format=3 uid="uid://pc82igl1tdi8"]
+
+[ext_resource type="Script" uid="uid://dn3mim67jpu74" path="res://pvz/pvz_zombie.gd" id="1_5qln7"]
+[ext_resource type="Texture2D" uid="uid://bmr6yfvcne0sk" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Skinny Walking Zombie Animation/Zombie-Tileset---_0394_Capa-395.png" id="2_xy8ug"]
+[ext_resource type="Texture2D" uid="uid://e8cech1abfyx" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Skinny Walking Zombie Animation/Zombie-Tileset---_0398_Capa-399.png" id="3_han6p"]
+[ext_resource type="Texture2D" uid="uid://dimv0fcxv65r6" path="res://Used Assets/Skinny Walking Zombie Animation/Zombie-Tileset---_0398_Capa-399 - Copy.png" id="4_jbe83"]
+[ext_resource type="Texture2D" uid="uid://bb6plqhqpdram" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Skinny Walking Zombie Animation/Zombie-Tileset---_0400_Capa-401.png" id="5_lateu"]
+[ext_resource type="Texture2D" uid="uid://xieocdbiymy8" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Skinny Walking Zombie Animation/Zombie-Tileset---_0396_Capa-397.png" id="6_v1rum"]
+[ext_resource type="Texture2D" uid="uid://q4g1pcjvbtns" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Skinny Walking Zombie Animation/Zombie-Tileset---_0395_Capa-396.png" id="7_nb6nu"]
+[ext_resource type="Texture2D" uid="uid://diql21c0tq5xd" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Skinny Walking Zombie Animation/Zombie-Tileset---_0397_Capa-398.png" id="8_kd5ds"]
+[ext_resource type="Texture2D" uid="uid://60ituclep82a" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Skinny Walking Zombie Animation/Zombie-Tileset---_0399_Capa-400.png" id="9_sxxi2"]
+[ext_resource type="Texture2D" uid="uid://b5wlagulbkhbi" path="res://Used Assets/Skinny Walking Zombie Animation/Zombie-Tileset---_0397_Capa-398 - Copy.png" id="10_k7ypm"]
+[ext_resource type="Texture2D" uid="uid://p77wbaqwwovw" path="res://Used Assets/Skinny Walking Zombie Animation/Zombie-Tileset---_0399_Capa-400 - Copy.png" id="11_lb1of"]
+[ext_resource type="Texture2D" uid="uid://cpf8w13kr72t6" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Skinny Walking Zombie Animation/Zombie-Tileset---_0401_Capa-402.png" id="12_k3eqx"]
+[ext_resource type="Texture2D" uid="uid://16dddqemnbvo" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Skinny Walking Zombie Animation/Zombie-Tileset---_0402_Capa-403.png" id="13_uiocr"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_66df8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_xy8ug")
+}],
+"loop": true,
+"name": &"idle_down",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_han6p")
+}],
+"loop": true,
+"name": &"idle_left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_jbe83")
+}],
+"loop": true,
+"name": &"idle_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_lateu")
+}],
+"loop": true,
+"name": &"idle_up",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_v1rum")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_nb6nu")
+}],
+"loop": true,
+"name": &"walk_down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_kd5ds")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_sxxi2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_kd5ds")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_han6p")
+}],
+"loop": true,
+"name": &"walk_left",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_k7ypm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_lb1of")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_k7ypm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_jbe83")
+}],
+"loop": true,
+"name": &"walk_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_k3eqx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_uiocr")
+}],
+"loop": true,
+"name": &"walk_up",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7cenq"]
+size = Vector2(8, 7)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xy8ug"]
+size = Vector2(4, 12)
+
+[node name="Zombie" type="CharacterBody2D"]
+collision_layer = 2
+collision_mask = 4
+script = ExtResource("1_5qln7")
+speed = 10.0
+health = 5.0
+attack_time = 1.0
+damage = 1.0
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_66df8")
+animation = &"walk_left"
+frame_progress = 0.626652
+
+[node name="ColliderComponent" type="CollisionShape2D" parent="."]
+position = Vector2(0, 1.5)
+shape = SubResource("RectangleShape2D_7cenq")
+
+[node name="AttackArea" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackArea"]
+position = Vector2(-6, 0)
+shape = SubResource("RectangleShape2D_xy8ug")
+
+[node name="AttackTimer" type="Timer" parent="."]
+
+[connection signal="body_entered" from="AttackArea" to="." method="_on_attack_area_body_entered"]
+[connection signal="body_exited" from="AttackArea" to="." method="_on_attack_area_body_exited"]
+[connection signal="timeout" from="AttackTimer" to="." method="_on_attack_timer_timeout"]

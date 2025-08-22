@@ -1,0 +1,125 @@
+[gd_scene load_steps=15 format=3 uid="uid://bugafjug0vfjg"]
+
+[ext_resource type="Script" uid="uid://bc5j1lop0fqwn" path="res://pvz/pvz_player.gd" id="1_7ae4x"]
+[ext_resource type="Texture2D" uid="uid://dkrk107nt6bq1" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Player Character Walking Animation Frames/Zombie-Tileset---_0482_Capa-483.png" id="1_b26j0"]
+[ext_resource type="Texture2D" uid="uid://7xmx1l5gwljo" path="res://Used Assets/Player Character Walking Animation Frames/Zombie-Tileset---_0479_Capa-480 - Copy.png" id="2_ivps1"]
+[ext_resource type="Texture2D" uid="uid://duuik000lt62m" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Player Character Walking Animation Frames/Zombie-Tileset---_0476_Capa-477.png" id="2_n7ghd"]
+[ext_resource type="Texture2D" uid="uid://bushgxuv4lly1" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Player Character Walking Animation Frames/Zombie-Tileset---_0477_Capa-478.png" id="4_ivps1"]
+[ext_resource type="Texture2D" uid="uid://blxkmdik80v1q" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Player Character Walking Animation Frames/Zombie-Tileset---_0478_Capa-479.png" id="5_urp6f"]
+[ext_resource type="Texture2D" uid="uid://bbgs2yv833yqr" path="res://Used Assets/Player Character Walking Animation Frames/Zombie-Tileset---_0481_Capa-482 - Copy.png" id="7_urp6f"]
+[ext_resource type="Texture2D" uid="uid://7mj7h0gemnhp" path="res://Used Assets/Player Character Walking Animation Frames/Zombie-Tileset---_0480_Capa-481 - Copy.png" id="8_bwjto"]
+[ext_resource type="Texture2D" uid="uid://dm62lmsgkm0ee" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Player Character Walking Animation Frames/Zombie-Tileset---_0483_Capa-484.png" id="8_u1c27"]
+[ext_resource type="Texture2D" uid="uid://dqvjstmq6ndyg" path="res://Zombie Apocalypse Tileset/Organized separated sprites/Player Character Walking Animation Frames/Zombie-Tileset---_0484_Capa-485.png" id="9_op7ga"]
+[ext_resource type="Texture2D" uid="uid://d4espn54op67b" path="res://pvz/sprites/player.png" id="10_jjxv4"]
+[ext_resource type="Texture2D" uid="uid://0q1jnnrson5q" path="res://pvz/sprites/shotgun.png" id="13_7ae4x"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ivps1"]
+size = Vector2(5, 5)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_q13i1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_n7ghd")
+}],
+"loop": true,
+"name": &"idle_down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ivps1")
+}],
+"loop": true,
+"name": &"idle_left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_jjxv4")
+}],
+"loop": true,
+"name": &"idle_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_b26j0")
+}],
+"loop": true,
+"name": &"idle_up",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_ivps1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_urp6f")
+}],
+"loop": true,
+"name": &"walk_down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_urp6f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_bwjto")
+}],
+"loop": true,
+"name": &"walk_left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_jjxv4")
+}],
+"loop": true,
+"name": &"walk_right",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_u1c27")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_op7ga")
+}],
+"loop": true,
+"name": &"walk_up",
+"speed": 5.0
+}]
+
+[node name="Player" type="CharacterBody2D" groups=["Player"]]
+z_index = 1
+z_as_relative = false
+y_sort_enabled = true
+texture_filter = 1
+disable_mode = 2
+collision_mask = 6
+script = ExtResource("1_7ae4x")
+speed = 50.0
+
+[node name="ColliderComponent" type="CollisionShape2D" parent="."]
+position = Vector2(0.5, 1.5)
+shape = SubResource("RectangleShape2D_ivps1")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_q13i1")
+animation = &"idle_right"
+
+[node name="AttackDelay" type="Timer" parent="."]
+
+[node name="Shotgun" type="Sprite2D" parent="."]
+position = Vector2(1, 3)
+scale = Vector2(0.90625, 0.75)
+texture = ExtResource("13_7ae4x")
+
+[node name="Barrel" type="Node2D" parent="Shotgun"]
+position = Vector2(5.51724, -1.33333)
+scale = Vector2(1.10345, 1.33333)
+
+[connection signal="timeout" from="AttackDelay" to="." method="_on_attack_delay_timeout"]

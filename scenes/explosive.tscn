@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://b8kgxusp018je"]
+
+[ext_resource type="Script" uid="uid://ddejcoosg1phh" path="res://scripts/explosive.gd" id="1_y3c5q"]
+
+[node name="Explosive" type="Node2D"]
+texture_filter = 1
+script = ExtResource("1_y3c5q")
+damage = 5.0
+fuse_time = 2.0
+
+[node name="FuseTimer" type="Timer" parent="."]
+
+[connection signal="timeout" from="FuseTimer" to="." method="_on_fuse_timer_timeout"]
